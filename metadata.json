@@ -1,6 +1,5 @@
 {
-  "name": "Regime Sentinel",
-  "description": "Read-only market-regime monitor and explainable risk-guardrail dashboard for Futures and Options traders on Delta Exchange India.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "DELTA-TRADE-BOT-IIT-BOMBAY",
+  "description": "Runtime shell for imported repository maharghyasamanta/DELTA-TRADE-BOT-IIT-BOMBAY.",
+  "requestFramePermissions": []
 }
